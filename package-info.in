@@ -1,0 +1,19 @@
+(footnote
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Footnoting in mail message editing modes."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (footnote-cyrillic footnote-greek footnote-han footnote-hebrew footnote-kana footnote)
+   requires (REQUIRES)
+   type regular
+))
